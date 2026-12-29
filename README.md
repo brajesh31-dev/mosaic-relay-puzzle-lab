@@ -92,6 +92,14 @@ The official [Global Game Jam history](https://globalgamejam.org/history) lists 
 
 The decorative ink plate SVG is original and explicitly not one of the solutions; its geometry is a separate illustrative sample. The game board is rendered from actual cell states and exact clue status. The ink and cross marks are plain graphic forms; the paper and register textures are original CSS. No sound, recorded music, external typeface or protected asset is included.
 
+## Verified hosted preview
+
+The initial exact 28-path source snapshot ([aabe40ec35f9086e296c5d32f1f2b544da17af5f](https://github.com/brajesh31-dev/mosaic-relay-puzzle-lab/commit/aabe40ec35f9086e296c5d32f1f2b544da17af5f)) passed [Pages verification and deployment](https://github.com/brajesh31-dev/mosaic-relay-puzzle-lab/actions/runs/52419599370) and [CodeQL](https://github.com/brajesh31-dev/mosaic-relay-puzzle-lab/actions/runs/52419599213). [Play the hosted puzzle](https://brajesh31-dev.github.io/mosaic-relay-puzzle-lab/).
+
+An independent live browser check completed one Window Crest line with two ink marks and four empty marks: the receipt showed 1/12 complete, 2 ink, 4 empty, 30 unknown, zero conflicts and 6 edits. Overpainting an empty mark with ink produced 0/12 complete, 3 ink, 3 empty, 30 unknown, one conflict and 7 edits; Undo restored the exact previous line and receipt. The full Window Crest was then solved in 36 explicit cell assignments, with 12/12 clues complete, 22 ink, 14 empty, zero unknown and zero conflicts. All 36 native tile buttons became disabled and Undo received focus. Undo restored 10/12 complete, 22 ink, 13 empty, one unknown, zero conflicts and 35 edits; Reset restored the entirely undecided plate with zero edits. Selecting Quiet Kite showed all 36 unknown and its zero-run first-row clue open. The solution bitmap is deliberately not reproduced in this evidence record.
+
+At the verification point, all four independently inspected security alert lists had zero open alerts. These observations describe the tested software snapshot, not a guarantee about future operation or security. The separate broad direct public exact-byte audit and deployed custom-404 audit were deferred due to the environment access boundary; local exact-byte and hosted fixture checks remain distinct.
+
 ## Project guides
 
 - [Model, uniqueness and explicit completion](docs/MODEL.md)
