@@ -1,0 +1,14 @@
+name: Clue or completion discrepancy
+description: Report finite run or line-state mismatch
+body:
+  - type: textarea
+    attributes:
+      label: Original plate, line clue and tri-state values
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Independent expected status and actual status
+      description: Use the fictional bundled puzzle only.
+    validations:
+      required: true
